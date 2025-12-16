@@ -1,0 +1,5 @@
+{
+  "name": "Neon Hangman AI",
+  "description": "A modern, neon-styled Hangman game featuring AI-generated word lists powered by Gemini or custom user inputs.",
+  "requestFramePermissions": []
+}
